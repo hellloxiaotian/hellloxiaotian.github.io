@@ -542,26 +542,25 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 
 <div class="team-grid">
 
-
 <h3>Postdoctoral Fellows and PhD Students（在读博后/博士生）</h3>
 
 <div class="box">
 	<div class="img">
 		<img src="picture/Jingyuan Xie.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">谢静远, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级博士生；西北工业大学（硕）、西北工业大学（本）（国奖、研一上进组，2篇IEEE TIP，1篇CCF T2，1篇CVPR Workshop，授权1项发明专利））</div>
+		<div class="desc">Jingyuan Xie, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2027; M.S., Northwestern Polytechnical University; B.S., Northwestern Polytechnical University (National Scholarship; joined the group in the first year of the M.S. program; 2 IEEE TIP papers, 1 CCF T2 paper, 1 CVPR Workshop paper, 1 granted invention patent))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Weiqiang Xin.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">辛维强, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级博士生；西北工业大学（硕）、西北工业大学（本）（国奖、校优秀研究生）（大四开始进组，1篇IEEE TCE，2篇SCI，1项发明专利受理））</div>
+		<div class="desc">Weiqiang Xin, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2027; M.S., Northwestern Polytechnical University; B.S., Northwestern Polytechnical University (National Scholarship; University Outstanding Graduate Student; joined the group in the senior year; 1 IEEE TCE paper, 2 SCI papers, 1 invention patent application))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Tongtong Cheng.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">程童桐, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级博士生；香港中文大学（硕）、西北工业大学（本）（大四开始进组，联合培养硕士，推荐阿里实习ing）（1篇IEEE TCE，1篇AI Review，1篇SCI，1篇ACAIT会议论文））</div>
+		<div class="desc">Tongtong Cheng, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2027; M.S., The Chinese University of Hong Kong; B.S., Northwestern Polytechnical University (joined the group in the senior year; joint M.S. program; recommended for an internship at Alibaba; 1 IEEE TCE paper, 1 AI Review paper, 1 SCI paper, 1 ACAIT conference paper))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -570,19 +569,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Ao Li.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">李澳, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级博士生；美国纽约大学（硕）、英国华威大学（硕）、英国诺丁汉大学（本））</div>
+		<div class="desc">Ao Li, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2027; M.S., New York University, USA; M.S., University of Warwick, UK; B.S., University of Nottingham, UK)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Ziang Wu.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">吴子昂, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生；香港科技大学（硕）、西北工业大学（本）（大四进组，1篇ACM Trans，2篇CCF C SCI，2篇SCI，1篇CCF T2 中国图象图形学报））</div>
+		<div class="desc">Ziang Wu, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026; M.S., The Hong Kong University of Science and Technology; B.S., Northwestern Polytechnical University (joined the group in the senior year; 1 ACM Transactions paper, 2 CCF C SCI papers, 2 SCI papers, 1 CCF T2 paper in Journal of Image and Graphics))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yiwei Wang.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">王奕为, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生；中国农业大学（硕）、中国农业大学（本）（1篇中科院一区SCI论文））</div>
+		<div class="desc">Yiwei Wang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026; M.S., China Agricultural University; B.S., China Agricultural University (1 CAS Tier-1 SCI paper))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -591,19 +590,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Binbin Zhang.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张彬彬, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生）</div>
+		<div class="desc">Binbin Zhang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Kaiwen Zha.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">查凯文, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生；（直博生）（1项受理发明专利））</div>
+		<div class="desc">Kaiwen Zha, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026; Direct Ph.D. student; 1 invention patent application)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yukun Cao.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">曹煜坤, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生；（直博生，本科亦为哈尔滨工业大学））</div>
+		<div class="desc">Yukun Cao, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026; Direct Ph.D. student; B.S. also from Harbin Institute of Technology)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -612,19 +611,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Mingjian Song.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">宋明键, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级博士生；西北工业大学（本）（直博生）（大一开始进组，1篇PR，1篇IEEE TCE，1篇CAAI A，1篇SCI））</div>
+		<div class="desc">Mingjian Song, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (Ph.D. student, Class of 2026; B.S., Northwestern Polytechnical University; direct Ph.D. student (joined the group in the freshman year; 1 Pattern Recognition paper, 1 IEEE TCE paper, 1 CAAI A-class journal paper, 1 SCI paper))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yang Liu.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">刘洋（访问生）, China （26级博士生；哈尔滨工程大学，2026.09-至今）</div>
+		<div class="desc">Yang Liu (Visiting Student), China (Ph.D. student, Class of 2026; Harbin Engineering University, Sep 2026–present)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Chen Shi.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">施晨（访问生）, China （25级博士生；哈尔滨医科大学，2025.09-至今）</div>
+		<div class="desc">Chen Shi (Visiting Student), China (Ph.D. student, Class of 2025; Harbin Medical University, Sep 2025–present)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -633,7 +632,7 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Gen Li.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">李根（访问生）, China （22级博士生；西北工业大学，2026.08-至今（受理1项发明专利））</div>
+		<div class="desc">Gen Li (Visiting Student), China (Ph.D. student, Class of 2022; Northwestern Polytechnical University, Aug 2026–present (1 invention patent application))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -644,19 +643,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Jingyuan Xie.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">谢静远, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China （24级硕士生；西北工业大学（本）（国奖、研一上进组，2篇IEEE TIP，1篇CCF T2，1篇CVPR Workshop，授权1项发明专利，拟在课题组读博））</div>
+		<div class="desc">Jingyuan Xie, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China (M.S. student, Class of 2024; B.S., Northwestern Polytechnical University (National Scholarship; joined the group in the first year of the M.S. program; 2 IEEE TIP papers, 1 CCF T2 paper, 1 CVPR Workshop paper, 1 granted invention patent; plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Weiqiang Xin.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">辛维强, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China （24级硕士生；西北工业大学（本）（国奖、校优秀研究生）（大四开始进组，1篇IEEE TCE，2篇SCI，1项发明专利受理，拟在课题组读博））</div>
+		<div class="desc">Weiqiang Xin, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China (M.S. student, Class of 2024; B.S., Northwestern Polytechnical University (National Scholarship; University Outstanding Graduate Student; joined the group in the senior year; 1 IEEE TCE paper, 2 SCI papers, 1 invention patent application; plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Xi Chen.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">陈曦, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China （24级硕士生；西北工业大学（本）（国奖、校优秀研究生）（大四开始进组，腾讯实习）（2篇SCI））</div>
+		<div class="desc">Xi Chen, <a href = "https://www.nwpu.edu.cn">Northwestern Polytechnical University</a>, China (M.S. student, Class of 2024; B.S., Northwestern Polytechnical University (National Scholarship; University Outstanding Graduate Student; joined the group in the senior year; internship at Tencent; 2 SCI papers))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -665,19 +664,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Tongtong Cheng.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">程童桐, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China （25级硕士生；西北工业大学（本）（大四开始进组，联合培养硕士，推荐阿里实习ing）（1篇IEEE TCE，1篇AI Review，1篇SCI，1篇ACAIT会议论文，拟在课题组读博））</div>
+		<div class="desc">Tongtong Cheng, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China (M.S. student, Class of 2025; B.S., Northwestern Polytechnical University (joined the group in the senior year; joint M.S. program; recommended for an internship at Alibaba; 1 IEEE TCE paper, 1 AI Review paper, 1 SCI paper, 1 ACAIT conference paper; plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yang Xiao.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">肖扬, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；哈尔滨工业大学（威海）（本）（公司实习ing））</div>
+		<div class="desc">Yang Xiao, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; B.S., Harbin Institute of Technology, Weihai (interning at a company))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Mengyuan Wei.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">卫梦源, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；哈尔滨工业大学（威海）（本）（1篇EI，1项发明专利受理）（公司实习ing））</div>
+		<div class="desc">Mengyuan Wei, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; B.S., Harbin Institute of Technology, Weihai (1 EI paper, 1 invention patent application; interning at a company))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -686,19 +685,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Zihao Zhao.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">赵梓豪, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；哈尔滨工业大学（本）（公司实习ing））</div>
+		<div class="desc">Zihao Zhao, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; B.S., Harbin Institute of Technology (interning at a company))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Le Hu.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">胡乐, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；武汉大学（本）（1项发明专利受理）（公司实习ing））</div>
+		<div class="desc">Le Hu, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; B.S., Wuhan University (1 invention patent application; interning at a company))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yu Deng.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">邓寓, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；天津大学（本）（1篇EI））</div>
+		<div class="desc">Yu Deng, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; B.S., Tianjin University (1 EI paper))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -707,19 +706,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Wenjie Liu.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">刘文杰, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生）</div>
+		<div class="desc">Wenjie Liu, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Kun Wen.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">温坤, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级硕士生；（2项发明专利受理））</div>
+		<div class="desc">Kun Wen, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2025; 2 invention patent applications)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Qi Meng.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">孟琦, <a href = "https://www.hku.hk">The University of Hong Kong</a>, China （26级硕士生；西北工业大学（本）（国奖）（大二开始进组，3篇SCI，联合培养硕士）（拟在课题组读博））</div>
+		<div class="desc">Qi Meng, <a href = "https://www.hku.hk">The University of Hong Kong</a>, China (M.S. student, Class of 2026; B.S., Northwestern Polytechnical University (National Scholarship; joined the group in the sophomore year; 3 SCI papers; joint M.S. program; plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -728,19 +727,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Yang Haoyan.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">杨昊岩, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China （26级硕士生；哈尔滨工业大学（本）（拟在课题组读博））</div>
+		<div class="desc">Yang Haoyan, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China (M.S. student, Class of 2026; B.S., Harbin Institute of Technology (plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yachun Du.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">杜亚酌, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；东南大学（本））</div>
+		<div class="desc">Yachun Du, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Southeast University)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Ruojie Ran.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">冉若杰, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；哈尔滨工业大学（威海）（本））</div>
+		<div class="desc">Ruojie Ran, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Harbin Institute of Technology, Weihai)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -749,19 +748,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Tianle Zhou.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">周天乐, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；哈尔滨工业大学（深圳）（本）（拟在课题组读博））</div>
+		<div class="desc">Tianle Zhou, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Harbin Institute of Technology, Shenzhen (plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Dingning Zheng.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">郑丁宁, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；哈尔滨工业大学（威海）（本）（拟在课题组读博））</div>
+		<div class="desc">Dingning Zheng, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Harbin Institute of Technology, Weihai (plans to pursue a Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Hangshuo Zhang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张航朔, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；大连理工大学（本））</div>
+		<div class="desc">Hangshuo Zhang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Dalian University of Technology)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -770,19 +769,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Qipeng Ma.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">马琦鹏, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生；西北农林大学（本））</div>
+		<div class="desc">Qipeng Ma, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026; B.S., Northwest A&F University)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Dechen Li.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">李德辰, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生）</div>
+		<div class="desc">Dechen Li, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Ziyi Wu.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">吴子熠, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生）</div>
+		<div class="desc">Ziyi Wu, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -791,19 +790,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Jing Lin.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">林箐, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （26级硕士生）</div>
+		<div class="desc">Jing Lin, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Jiyu Chen.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">陈际羽, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；（读硕/硕转博））</div>
+		<div class="desc">Jiyu Chen, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program / M.S.-to-Ph.D. track))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Xiaowen Chen.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">陈小文, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；（读硕/硕转博））</div>
+		<div class="desc">Xiaowen Chen, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program / M.S.-to-Ph.D. track))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -812,19 +811,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Qiushuo Wang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">王秋硕, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；（读硕/硕转博））</div>
+		<div class="desc">Qiushuo Wang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program / M.S.-to-Ph.D. track))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yiming Li.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">李易明, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；（读硕））</div>
+		<div class="desc">Yiming Li, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Songxin He.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">何松鑫, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；（读硕））</div>
+		<div class="desc">Songxin He, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -833,19 +832,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Yanyu Qiu.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">邱岩宇, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China （27级硕士生；哈尔滨工业大学（本）（读硕/课题组读博））</div>
+		<div class="desc">Yanyu Qiu, <a href = "https://www.cuhk.edu.hk">The Chinese University of Hong Kong</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology (M.S. program / Ph.D. in the group))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Mingjie Zhang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张茗杰, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （27级硕士生；哈尔滨工业大学（威海）（本）（读硕/已发表一作CCF A/IEEE TKDE））</div>
+		<div class="desc">Mingjie Zhang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (M.S. student, Class of 2027; B.S., Harbin Institute of Technology, Weihai (M.S. program; published a first-author CCF A / IEEE TKDE paper))</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Liqing Chen.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">陈丽晴（访问生）, China （24级硕士生）</div>
+		<div class="desc">Liqing Chen (Visiting Student), China (M.S. student, Class of 2024)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -854,19 +853,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Jinglong Zhang.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张景龙（访问生）, China （24级硕士生；1篇中文核心）</div>
+		<div class="desc">Jinglong Zhang (Visiting Student), China (M.S. student, Class of 2024; 1 Chinese core journal paper)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Haoyang Zhuang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">庄皓阳（访问生）, China （25级硕士生）</div>
+		<div class="desc">Haoyang Zhuang (Visiting Student), China (M.S. student, Class of 2025)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Yuhang Cao.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">曹玉航（访问生）, China （25级硕士生）</div>
+		<div class="desc">Yuhang Cao (Visiting Student), China (M.S. student, Class of 2025)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -875,19 +874,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Jingbiao Chen.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">陈靖彪（访问生）, China （25级硕士生）</div>
+		<div class="desc">Jingbiao Chen (Visiting Student), China (M.S. student, Class of 2025)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Liangbo Lv.jpg" >
 		<div class="desc_blank"> </div>
-		<div class="desc">吕博梁（访问生）, China （26级硕士生）</div>
+		<div class="desc">Liangbo Lv (Visiting Student), China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Zhenyan Zhang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张振岩（访问生）, China （26级硕士生）</div>
+		<div class="desc">Zhenyan Zhang (Visiting Student), China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -896,13 +895,13 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<img src="picture/Hai Zhang.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">张海（访问生）, China （26级硕士生）</div>
+		<div class="desc">Hai Zhang (Visiting Student), China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<img src="picture/Juncheng Ye.png" >
 		<div class="desc_blank"> </div>
-		<div class="desc">叶俊呈（访问生）, China （26级硕士生）</div>
+		<div class="desc">Juncheng Ye (Visiting Student), China (M.S. student, Class of 2026)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -913,19 +912,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">陈际羽, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生/硕转博）</div>
+		<div class="desc">Jiyu Chen, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group / M.S.-to-Ph.D. track)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">陈小文, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生/硕转博）</div>
+		<div class="desc">Xiaowen Chen, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group / M.S.-to-Ph.D. track)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">王秋硕, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生/硕转博）</div>
+		<div class="desc">Qiushuo Wang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group / M.S.-to-Ph.D. track)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -934,19 +933,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">李易明, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生）</div>
+		<div class="desc">Yiming Li, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">何松鑫, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生/硕转博）</div>
+		<div class="desc">Songxin He, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group / M.S.-to-Ph.D. track)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">邱岩宇, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （23级本科生；拟在课题组攻读27级硕士研究生，香港中文大学与哈工大联合培养/拟在组内攻读博士）</div>
+		<div class="desc">Yanyu Qiu, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2023; plans to pursue the Class of 2027 M.S. program in the group (joint program between CUHK and HIT) / plans to pursue a Ph.D. in the group)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -955,19 +954,19 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">张茗杰, <a href = "https://www.hitwh.edu.cn/">Harbin Institute of Technology, Weihai</a>, China （23级本科生；发表1篇一作IEEE TKDE/CCF A（拟在课题组攻读27级硕士研究生））</div>
+		<div class="desc">Mingjie Zhang, <a href = "https://www.hitwh.edu.cn/">Harbin Institute of Technology, Weihai</a>, China (B.S. student, Class of 2023; published a first-author IEEE TKDE / CCF A paper; plans to pursue the Class of 2027 M.S. program in the group)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">王朝, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （24级本科生）</div>
+		<div class="desc">Chao Wang, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2024)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">代帅, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级本科生；院士班（考察ing）（大一开始进组，拟在课题组攻读29级硕士研究生））</div>
+		<div class="desc">Shuai Dai, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2025; Academician Class (under evaluation); joined the group in the freshman year; plans to pursue the Class of 2029 M.S. program in the group)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
@@ -976,76 +975,78 @@ Yang Zhuowei, Fu Zhuoqun, Yang Haobo, and Cheng Tongtong received the Third Priz
 	<div class="img">
 		<!-- <img src="" > -->
 		<div class="desc_blank"> </div>
-		<div class="desc">公超艺, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China （25级本科生；院士班（考察ing）（大一开始进组，拟在课题组攻读29级硕士研究生））</div>
+		<div class="desc">Chaoyi Gong, <a href = "https://www.hit.edu.cn/">Harbin Institute of Technology</a>, China (B.S. student, Class of 2025; Academician Class (under evaluation); joined the group in the freshman year; plans to pursue the Class of 2029 M.S. program in the group)</div>
 		<div class="desc_blank_2"> </div>
 	</div>
 </div>
 
 </div>
 
-### 毕业研究生（博后/博/硕）
+### Graduated Graduate Students (Postdoc/Ph.D./M.S.)
 
-- 博士后 方婧 西北工业大学博士后 武汉大学博士 -> 江苏省警官学院（提前批招生院校）/公务员
-- 博 胡英彪 澳门理工大学（博）（访问生）-> 暨南大学
-- 博 李辉年 澳门科技大学（博）（访问生）-> 哈尔滨工业大学博后
-- 博 俞为 西北工业大学（博）-> 西北工业大学
-- 博 天博 西北工业大学（博）-> 西北工业大学
-- 博 英豪 西北工业大学（博）-> 西北工业大学
-- 24级硕 谢静远 西北工业大学（硕）、西北工业大学（本）（国奖、研一上进组，2篇IEEE TIP，1篇CCF T2，1篇CVPR Workshop，授权1项发明专利）-> 哈尔滨工业大学（博）
-- 24级硕 辛维强 西北工业大学（硕）、西北工业大学（本）（国奖、校优秀研究生）（大四开始进组，1篇IEEE TCE，2篇SCI，1项发明专利受理）-> 哈尔滨工业大学（博）
-- 25级硕 程童桐 香港中文大学（硕）、西北工业大学（本）（大四开始进组，联合培养硕士，推荐阿里实习ing）（1篇IEEE TCE，1篇AI Review，1篇SCI，1篇ACAIT会议论文）-> 哈尔滨工业大学（博）
-- 25级硕 吴子昂 香港科技大学（硕，课题组联合培养）-> 哈尔滨工业大学（博）
-- 23级硕 苏沛贤 深圳大学（硕）（访问生）
-- 23级硕 陈慕晗 西北工业大学（硕）-> 百度（校优秀研究生）（年薪70W+）
-- 23级硕 杨俊健 西北工业大学（硕）、西北工业大学（本）-> 中国石油（新疆）（校优秀研究生）
-- 22级硕 许治新 北京信息科技大学（硕）（访问生）-> 北京奈亚信息技术有限公司
-- 19级博 胡雨轩 中南大学（博）（协助指导）-> 长沙理工大学
-- 22级硕 高西 西北工业大学（硕）-> 海康威视
-- 21级硕 弓然 西北工业大学（硕）-> 西北工业大学（博）（校优秀毕业生）
-- 21级硕 关林 西北工业大学（硕）-> 上海**公司（校优秀毕业生、国奖）
-- 21级硕 赵慧 湖南大学（硕）（协助指导）-> 京东
-- 21级硕 李超 中南大学（硕）（协助指导）-> 湖南**公司
-- 21级硕 谢少东 中南大学（硕）（协助指导）-> 湖南**公司
-- 20级硕 关玉 中南大学（硕）（协助指导）-> 中南大学（博）
-- 19级硕 宋强 广西师范大学（硕）（协助指导）-> 中南大学（博）
-- 19级硕 曾加 西北工业大学（硕）-> 广州商学院（教师）
+- Postdoctoral Fellow Jing Fang, Postdoctoral Fellow at Northwestern Polytechnical University, Ph.D. from Wuhan University -> Jiangsu Police Institute (early-admission institution) / civil servant
+- Ph.D. Yingbiao Hu, Ph.D. at Macao Polytechnic University (visiting student) -> Jinan University
+- Ph.D. Huinian Li, Ph.D. at Macao University of Science and Technology (visiting student) -> Postdoctoral Fellow at Harbin Institute of Technology
+- Ph.D. Wei Yu, Ph.D. at Northwestern Polytechnical University -> Northwestern Polytechnical University
+- Ph.D. Tianbo, Ph.D. at Northwestern Polytechnical University -> Northwestern Polytechnical University
+- Ph.D. Yinghao, Ph.D. at Northwestern Polytechnical University -> Northwestern Polytechnical University
+- M.S. (Class of 2024) Jingyuan Xie, M.S. and B.S. from Northwestern Polytechnical University (National Scholarship; joined the group in the first year of the M.S. program; 2 IEEE TIP papers, 1 CCF T2 paper, 1 CVPR Workshop paper, 1 granted invention patent) -> Ph.D. at Harbin Institute of Technology
+- M.S. (Class of 2024) Weiqiang Xin, M.S. and B.S. from Northwestern Polytechnical University (National Scholarship; University Outstanding Graduate Student; joined the group in the senior year; 1 IEEE TCE paper, 2 SCI papers, 1 invention patent application) -> Ph.D. at Harbin Institute of Technology
+- M.S. (Class of 2025) Tongtong Cheng, M.S. from The Chinese University of Hong Kong; B.S. from Northwestern Polytechnical University (joined the group in the senior year; joint M.S. program; recommended for an internship at Alibaba; 1 IEEE TCE paper, 1 AI Review paper, 1 SCI paper, 1 ACAIT conference paper) -> Ph.D. at Harbin Institute of Technology
+- M.S. (Class of 2025) Ziang Wu, M.S. at The Hong Kong University of Science and Technology (joint training in the group) -> Ph.D. at Harbin Institute of Technology
+- M.S. (Class of 2023) Peixian Su, M.S. at Shenzhen University (visiting student)
+- M.S. (Class of 2023) Muhan Chen, M.S. at Northwestern Polytechnical University -> Baidu (University Outstanding Graduate Student; annual salary 700k+ RMB)
+- M.S. (Class of 2023) Junjian Yang, M.S. and B.S. from Northwestern Polytechnical University -> China National Petroleum Corporation (Xinjiang) (University Outstanding Graduate Student)
+- M.S. (Class of 2022) Zhixin Xu, M.S. at Beijing Information Science and Technology University (visiting student) -> Beijing Naya Information Technology Co., Ltd.
+- Ph.D. (Class of 2019) Yuxuan Hu, Ph.D. at Central South University (co-supervised) -> Changsha University of Science and Technology
+- M.S. (Class of 2022) Xi Gao, M.S. at Northwestern Polytechnical University -> Hikvision
+- M.S. (Class of 2021) Ran Gong, M.S. at Northwestern Polytechnical University -> Ph.D. at Northwestern Polytechnical University (University Outstanding Graduate)
+- M.S. (Class of 2021) Lin Guan, M.S. at Northwestern Polytechnical University -> a company in Shanghai (University Outstanding Graduate; National Scholarship)
+- M.S. (Class of 2021) Hui Zhao, M.S. at Hunan University (co-supervised) -> JD.com
+- M.S. (Class of 2021) Chao Li, M.S. at Central South University (co-supervised) -> a company in Hunan
+- M.S. (Class of 2021) Shaodong Xie, M.S. at Central South University (co-supervised) -> a company in Hunan
+- M.S. (Class of 2020) Yu Guan, M.S. at Central South University (co-supervised) -> Ph.D. at Central South University
+- M.S. (Class of 2019) Qiang Song, M.S. at Guangxi Normal University (co-supervised) -> Ph.D. at Central South University
+- M.S. (Class of 2019) Jia Zeng, M.S. at Northwestern Polytechnical University -> Guangzhou College of Commerce (faculty)
 
-### 毕业本科生
 
-- 23级本 陈际羽 哈尔滨工业大学（本）-> 哈尔滨工业大学（拟课题组读硕/硕转博）
-- 23级本 陈小文 哈尔滨工业大学（本）-> 哈尔滨工业大学（拟课题组读硕/硕转博）
-- 23级本 王秋硕 哈尔滨工业大学（本）-> 哈尔滨工业大学（拟课题组读硕/硕转博）
-- 23级本 李易明 哈尔滨工业大学（本）-> 哈尔滨工业大学（拟课题组读硕）
-- 23级本 邱岩宇 哈尔滨工业大学（本）-> 香港中文大学（拟课题组读硕/博）
-- 23级本 何松鑫 哈尔滨工业大学（本）（拟在课题组攻读27级硕士研究生）
-- 23级本 张茗杰 哈尔滨工业大学（威海）（本）-> 哈尔滨工业大学（拟课题组读硕）
-- 22级本 宋明键 西北工业大学（本）-> 哈尔滨工业大学（直博）
-- 22级本 王悦雷 哈尔滨工业大学（本）-> 哈尔滨工业大学（硕）
-- 22级本 孟琦 西北工业大学（本）-> 香港大学（硕、国奖）
-- 22级本 庞啟兴 哈尔滨工业大学（本）-> 哈尔滨工业大学（硕）
-- 22级本 杨昊岩 哈尔滨工业大学（本）-> 香港中文大学（硕）
-- 22级本 杨卓威 西北工业大学（本）-> 中关村学院（直博）（国奖x2）
-- 21级本 吴子昂 （西北工业大学校优秀本科生毕业论文、西工大校优秀毕业生）香港科技大学（硕）、哈尔滨工业大学（博）
-- 21级本 梁云峰 西北工业大学（本）-> 西北工业大学（硕）
-- 21级本 夏英豪 西北工业大学（本）-> 西北工业大学（硕）
-- 21级本 施博轩 哈尔滨工业大学（本）、美国卡内基梅隆大学（硕）
-- 20级本 辛维强 西北工业大学（本）->（西北工业大学校优秀本科生毕业论文）西北工业大学（硕）
-- 20级本 陈曦 西北工业大学（本）-> 西北工业大学（硕）
-- 20级本 白天佑 西北工业大学（本）-> 西安华为研究所
-- 20级 洪博 西北工业大学（本）-> 中广核
-- 20级 张烜华 西北工业大学（本）-> 中国移动（珠海）
-- 19级 王鹏维 西北工业大学（本）->（西北工业大学校优秀本科生毕业论文）新加坡国立大学（硕）、维也纳医科大学（博）
-- 19级 丁任 西北工业大学（本）-> 澳大利亚墨尔本大学（硕）
-- 19级 王瀚霆 西北工业大学（本）-> 浙江大学（硕）
-- 19级 沈佳军 西北工业大学（本）-> 浙江大学（硕）
-- 20级 邹佳梁 西北工业大学（本）-> 英国布里斯托大学深造
-- 19级 Tufahel Ahmed 西北工业大学（本）-> 国外就业
-- 19级 马英鹏 西北工业大学（本）->（西北工业大学校优秀本科生毕业论文）澳门大学（硕）、澳门大学（博）
-- 18级 李哲远 西北工业大学（本）-> 澳门大学（硕）、澳门大学（博）
-- 18级 智珂岩 西北工业大学（本）-> 西北工业大学深造
-- 18级 焦天才 西北工业大学（本）-> 西安交通大学深造
-- 18级 符育玮 西北工业大学（本）-> 西北工业大学深造
-- 18级 刘子瑞 西北工业大学（本）-> 华中师范大学深造
+### Graduated Undergraduates (B.S.)
+
+- B.S. (Class of 2023) Jiyu Chen, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (plans to pursue an M.S. / M.S.-to-Ph.D. in the group)
+- B.S. (Class of 2023) Xiaowen Chen, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (plans to pursue an M.S. / M.S.-to-Ph.D. in the group)
+- B.S. (Class of 2023) Qiushuo Wang, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (plans to pursue an M.S. / M.S.-to-Ph.D. in the group)
+- B.S. (Class of 2023) Yiming Li, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (plans to pursue an M.S. in the group)
+- B.S. (Class of 2023) Yanyu Qiu, B.S. from Harbin Institute of Technology -> The Chinese University of Hong Kong (plans to pursue an M.S. / Ph.D. in the group)
+- B.S. (Class of 2023) Songxin He, B.S. from Harbin Institute of Technology (plans to pursue the Class of 2027 M.S. program in the group)
+- B.S. (Class of 2023) Mingjie Zhang, B.S. from Harbin Institute of Technology, Weihai -> Harbin Institute of Technology (plans to pursue an M.S. in the group)
+- B.S. (Class of 2022) Mingjian Song, B.S. from Northwestern Polytechnical University -> Harbin Institute of Technology (direct Ph.D.)
+- B.S. (Class of 2022) Yuelei Wang, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (M.S.)
+- B.S. (Class of 2022) Qi Meng, B.S. from Northwestern Polytechnical University -> The University of Hong Kong (M.S.; National Scholarship)
+- B.S. (Class of 2022) Qixing Pang, B.S. from Harbin Institute of Technology -> Harbin Institute of Technology (M.S.)
+- B.S. (Class of 2022) Haoyan Yang, B.S. from Harbin Institute of Technology -> The Chinese University of Hong Kong (M.S.)
+- B.S. (Class of 2022) Zhuowei Yang, B.S. from Northwestern Polytechnical University -> Zhongguancun Academy (direct Ph.D.) (National Scholarship x2)
+- B.S. (Class of 2021) Ziang Wu (University Outstanding Undergraduate Thesis; University Outstanding Graduate) -> M.S. at The Hong Kong University of Science and Technology; Ph.D. at Harbin Institute of Technology
+- B.S. (Class of 2021) Yunfeng Liang, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (M.S.)
+- B.S. (Class of 2021) Yinghao Xia, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (M.S.)
+- B.S. (Class of 2021) Boxuan Shi, B.S. from Harbin Institute of Technology; M.S. at Carnegie Mellon University, USA
+- B.S. (Class of 2020) Weiqiang Xin, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (M.S.) (University Outstanding Undergraduate Thesis)
+- B.S. (Class of 2020) Xi Chen, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (M.S.)
+- B.S. (Class of 2020) Tianyou Bai, B.S. from Northwestern Polytechnical University -> Huawei Research Institute (Xi'an)
+- B.S. (Class of 2020) Bo Hong, B.S. from Northwestern Polytechnical University -> China General Nuclear Power Corporation (CGN)
+- B.S. (Class of 2020) Xuanhua Zhang, B.S. from Northwestern Polytechnical University -> China Mobile (Zhuhai)
+- B.S. (Class of 2019) Pengwei Wang, B.S. from Northwestern Polytechnical University -> National University of Singapore (M.S.); Medical University of Vienna (Ph.D.) (University Outstanding Undergraduate Thesis)
+- B.S. (Class of 2019) Ren Ding, B.S. from Northwestern Polytechnical University -> University of Melbourne, Australia (M.S.)
+- B.S. (Class of 2019) Hanting Wang, B.S. from Northwestern Polytechnical University -> Zhejiang University (M.S.)
+- B.S. (Class of 2019) Jiajun Shen, B.S. from Northwestern Polytechnical University -> Zhejiang University (M.S.)
+- B.S. (Class of 2020) Jialiang Zou, B.S. from Northwestern Polytechnical University -> University of Bristol, UK (further study)
+- B.S. (Class of 2019) Tufahel Ahmed, B.S. from Northwestern Polytechnical University -> employed abroad
+- B.S. (Class of 2019) Yingpeng Ma, B.S. from Northwestern Polytechnical University -> University of Macau (M.S.); University of Macau (Ph.D.) (University Outstanding Undergraduate Thesis)
+- B.S. (Class of 2018) Zheyuan Li, B.S. from Northwestern Polytechnical University -> University of Macau (M.S.); University of Macau (Ph.D.)
+- B.S. (Class of 2018) Keyan Zhi, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (further study)
+- B.S. (Class of 2018) Tiancai Jiao, B.S. from Northwestern Polytechnical University -> Xi'an Jiaotong University (further study)
+- B.S. (Class of 2018) Yuwei Fu, B.S. from Northwestern Polytechnical University -> Northwestern Polytechnical University (further study)
+- B.S. (Class of 2018) Zirui Liu, B.S. from Northwestern Polytechnical University -> Central China Normal University (further study)
+
 
 <!-- ### Supporter
 This homepage is supported by Mr. Menghua Zheng in June, 2021.  -->
